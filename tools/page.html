@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="{lang}" dir="{dir}">
+<head>
+<meta charset="utf-8">
+<title>Warband Lite</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="{desc}">
+<meta property="og:title" content="Warband Lite">
+<meta property="og:description" content="{desc}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{site}img/poster.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="{site}">
+<link rel="alternate" hreflang="fa" href="{site}fa/">
+<link rel="icon" href="{up}img/icon.png">
+<link rel="stylesheet" href="{up}style.css">
+</head>
+<body>
+<nav>
+  <a class="name" href="#top" lang="en">Warband Lite</a>
+  <a href="#peoples">{n_peoples}</a>
+  <a href="#battles">{n_battles}</a>
+  <a class="keep" href="#download">{n_download}</a>
+  <a class="keep" href="#feedback">{n_feedback}</a>
+  <a class="lang" href="{other}" lang="{otherlang}" hreflang="{otherlang}">{othername}</a>
+</nav>
+
+<header class="hero" id="top">
+  <video id="film" src="{up}img/crossing.mp4" poster="{up}img/poster.jpg" muted loop playsinline preload="metadata" aria-label="{film}"></video>
+  <div class="hang">
+    <div class="pole"></div>
+    <div class="banner">
+      <h1 lang="en">Warband <span>Lite</span></h1>
+      <p>{lead}</p>
+      <a class="big" href="{file}">{get}</a>
+      <small>{free}</small>
+    </div>
+  </div>
+  <button class="pause" id="pause" type="button" data-play="{play}" data-pause="{pause}">{pause}</button>
+</header>
+
+<main>
+<section class="march">
+  <div class="words">
+    <h2>{march_h}</h2>
+    <p>{march_1}</p>
+    <p>{march_2}</p>
+  </div>
+  <img src="{up}img/march.webp" width="1280" height="720" alt="{march_alt}">
+</section>
+
+<section id="peoples">
+  <div class="head">
+    <h2>{peoples_h}</h2>
+    <p>{peoples_p}</p>
+  </div>
+  <div class="peoples">
+    <article class="human"><div><h3>{human_h}</h3><p>{human_p}</p></div><img src="{up}img/human.webp" width="1500" height="639" loading="lazy" alt="{human_alt}"></article>
+    <article class="elf"><div><h3>{elf_h}</h3><p>{elf_p}</p></div><img src="{up}img/elf.webp" width="1500" height="933" loading="lazy" alt="{elf_alt}"></article>
+    <article class="orc"><div><h3>{orc_h}</h3><p>{orc_p}</p></div><img src="{up}img/orc.webp" width="1445" height="584" loading="lazy" alt="{orc_alt}"></article>
+    <article class="wild"><div><h3>{wild_h}</h3><p>{wild_p}</p></div><img src="{up}img/wild.webp" width="1500" height="1072" loading="lazy" alt="{wild_alt}"></article>
+  </div>
+</section>
+
+<section class="fight" id="battles">
+  <div class="lines">
+    <img src="{up}img/line-vellum.webp" width="1920" height="1080" loading="lazy" alt="{line1_alt}">
+    <img src="{up}img/line-bonemarch.webp" width="1920" height="1080" loading="lazy" alt="{line2_alt}">
+  </div>
+  <div class="head">
+    <h2>{fight_h}</h2>
+    <p>{fight_p}</p>
+  </div>
+  <div class="keys">
+    <div><h3>{you_h}</h3><dl>
+      <dt><kbd>{k_left}</kbd></dt><dd>{d_attack}</dd>
+      <dt><kbd>{k_right}</kbd></dt><dd>{d_block}</dd>
+      <dt><kbd lang="en">Space</kbd></dt><dd>{d_dodge}</dd>
+      <dt dir="ltr"><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd><kbd>4</kbd></dt><dd>{d_abil}</dd>
+    </dl></div>
+    <div><h3>{men_h}</h3><dl lang="{lang}">
+      <dt><kbd>Q</kbd></dt><dd>{d_who}</dd>
+      <dt dir="ltr"><kbd>X</kbd><kbd>C</kbd></dt><dd>{d_hold}</dd>
+      <dt dir="ltr"><kbd>Z</kbd><kbd>V</kbd></dt><dd>{d_charge}</dd>
+      <dt><kbd>E</kbd></dt><dd>{d_form}</dd>
+    </dl></div>
+  </div>
+</section>
+
+<section class="siege">
+  <img src="{up}img/siege.webp" width="1920" height="1080" loading="lazy" alt="{siege_alt}">
+  <div class="words">
+    <h2>{siege_h}</h2>
+    <p>{siege_p}</p>
+  </div>
+</section>
+
+<section id="screens">
+  <div class="head"><h2>{screens_h}</h2></div>
+  <div class="reel" id="reel" tabindex="0" aria-label="{screens_h}">
+    <figure><img src="{up}img/screen-map.webp" width="1280" height="711" loading="lazy" alt=""><figcaption>{s_map}</figcaption></figure>
+    <figure><img src="{up}img/screen-orders.webp" width="1280" height="711" loading="lazy" alt=""><figcaption>{s_orders}</figcaption></figure>
+    <figure><img src="{up}img/screen-soldiers.webp" width="1280" height="711" loading="lazy" alt=""><figcaption>{s_soldiers}</figcaption></figure>
+    <figure><img src="{up}img/screen-market.webp" width="1280" height="711" loading="lazy" alt=""><figcaption>{s_market}</figcaption></figure>
+    <figure><img src="{up}img/screen-realms.webp" width="1280" height="711" loading="lazy" alt=""><figcaption>{s_realms}</figcaption></figure>
+    <figure><img src="{up}img/screen-help.webp" width="1280" height="711" loading="lazy" alt=""><figcaption>{s_help}</figcaption></figure>
+  </div>
+  <div class="turn">
+    <button type="button" id="prev" aria-label="{prev}"><svg viewBox="0 0 20 20"><path d="M13 3 6 10l7 7"/></svg></button>
+    <button type="button" id="next" aria-label="{next}"><svg viewBox="0 0 20 20"><path d="m7 3 7 7-7 7"/></svg></button>
+  </div>
+</section>
+
+<section class="get" id="download">
+  <div class="left">
+    <h2>{get_h}</h2>
+    <a class="big" href="{file}">{get}</a>
+    <ul>
+      <li>{f_version} <bdi data-r="version">0.3</bdi>{comma} <bdi id="date">2026-12-24</bdi></li>
+      <li>{f_size}</li>
+      <li>{f_needs}</li>
+      <li>{f_lang}</li>
+    </ul>
+  </div>
+  <ol>
+    <li><strong>{st1_h}</strong>{st1_p}</li>
+    <li><strong>{st2_h}</strong>{st2_p}</li>
+    <li><strong>{st3_h}</strong>{st3_p}</li>
+  </ol>
+  <p class="sum">{sum}<code data-r="sha256"></code></p>
+</section>
+
+<section class="tell" id="feedback">
+  <div class="left">
+    <h2>{tell_h}</h2>
+    <p>{tell_1}</p>
+    <p>{tell_2}</p>
+  </div>
+  <form id="form" method="POST" enctype="multipart/form-data">
+    <input type="hidden" name="_subject" value="Warband Lite feedback">
+    <input type="hidden" name="_template" value="table">
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_next" id="nextpage" value="">
+    <input type="hidden" name="version" id="version" value="">
+    <input type="hidden" name="page" value="{lang}">
+    <input class="trap" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div><label for="thoughts">{q1}</label><textarea id="thoughts" name="thoughts" required></textarea></div>
+    <div><label for="wrong">{q2} <span class="hint">{q2_hint}</span></label><textarea id="wrong" name="went wrong or unclear"></textarea></div>
+    <fieldset><legend>{q3}</legend><div class="pick">
+      <label><input type="radio" id="again-yes" name="would play again" value="yes">{yes}</label>
+      <label><input type="radio" id="again-maybe" name="would play again" value="maybe">{maybe}</label>
+      <label><input type="radio" id="again-no" name="would play again" value="no">{no}</label>
+    </div></fieldset>
+    <div class="two">
+      <div><label for="who">{q4} <span class="hint">{optional}</span></label><input type="text" id="who" name="name" autocomplete="nickname"></div>
+      <div><label for="reach">{q5} <span class="hint">{q5_hint}</span></label><input type="text" id="reach" name="contact"></div>
+    </div>
+    <div><label for="log">{q6} <span class="hint">{q6_hint}</span></label><input type="file" id="log" name="attachment" accept=".log,.txt,.png,.jpg,.jpeg,.zip"></div>
+    <button class="big" type="submit">{send}</button>
+    <p class="say" id="say" role="status" hidden data-off="{off}" data-big="{toobig}"></p>
+    <p class="hint">{privacy}</p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <p>{foot_1}</p>
+  <p>{foot_2}</p>
+</footer>
+
+<script src="{up}release.js"></script>
+<script src="{up}page.js"></script>
+</body>
+</html>
