@@ -136,14 +136,8 @@
     <p>این نسخهٔ آزمایشی است، پس چیزهایی که اذیتت کرد به‌اندازهٔ چیزهایی که خوشت آمد به درد می‌خورد. کوتاه هم بنویسی خوب است، فارسی یا انگلیسی.</p>
     <p>اگر چیزی خراب شد، فایل <bdi lang="en">Player.log</bdi> خیلی کمک می‌کند. قبل از اجرای دوبارهٔ بازی آن را بردار، چون با هر اجرا از نو نوشته می‌شود. برای پیدا کردنش این را در نوار آدرس یک پوشه بگذار:<code class="path">%USERPROFILE%\AppData\LocalLow\mhk\Warlords of Alborz\Player.log</code></p>
   </div>
-  <form id="form" method="POST" enctype="multipart/form-data">
-    <input type="hidden" name="_subject" value="Warlords of Alborz feedback">
-    <input type="hidden" name="_template" value="table">
-    <input type="hidden" name="_captcha" value="false">
-    <input type="hidden" name="_next" id="nextpage" value="">
-    <input type="hidden" name="version" id="version" value="">
-    <input type="hidden" name="page" value="fa">
-    <input class="trap" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <form id="form">
+    <input class="trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div><label for="thoughts">نظرت دربارهٔ بازی چیست؟</label><textarea id="thoughts" name="thoughts" required></textarea></div>
     <div><label for="wrong">چه چیزی خراب بود یا معلوم نبود؟ <span class="hint">وقتی پیش آمد داشتی چه کار می‌کردی؟</span></label><textarea id="wrong" name="went wrong or unclear"></textarea></div>
     <fieldset><legend>باز هم بازی می‌کنی؟</legend><div class="pick">
@@ -155,10 +149,10 @@
       <div><label for="who">اسمت <span class="hint">اختیاری</span></label><input type="text" id="who" name="name" autocomplete="nickname"></div>
       <div><label for="reach">کجا جوابت را بدهم؟ <span class="hint">ایمیل یا تلگرام، اختیاری</span></label><input type="text" id="reach" name="contact"></div>
     </div>
-    <div><label for="log">فایل Player.log یا عکس صفحه <span class="hint">اختیاری، تا ۹ مگابایت</span></label><input type="file" id="log" name="attachment" accept=".log,.txt,.png,.jpg,.jpeg,.zip"></div>
+    <div><label for="log">فایل Player.log <span class="hint">اختیاری، فقط بخش آخرش فرستاده می‌شود</span></label><input type="file" id="log" accept=".log,.txt"></div>
     <button class="big" type="submit">فرستادن نظر</button>
-    <p class="say" id="say" role="status" hidden data-off="فرم هنوز وصل نشده است، پس چیزی فرستاده نشد." data-big="این فایل بزرگ‌تر از ۹ مگابایت است. آن را zip کن یا بدون فایل بفرست."></p>
-    <p class="hint">چیزی که می‌نویسی از طریق <bdi lang="en">formsubmit.co</bdi> به ایمیل من فرستاده می‌شود. فایل <bdi lang="en">Player.log</bdi> نام کاربری ویندوز و مدل کارت گرافیکت را هم در خودش دارد.</p>
+    <p class="say" id="say" role="status" hidden data-off="فرم هنوز وصل نشده است، پس چیزی فرستاده نشد." data-fail="فرستاده نشد. نوشته‌ات هنوز همین‌جاست: یک دقیقهٔ دیگر دوباره امتحان کن، یا آن را کپی کن و خودت برایم بفرست." data-wait="در حال فرستادن…"></p>
+    <p class="hint">چیزی که می‌نویسی از طریق <bdi lang="en">web3forms.com</bdi> به ایمیل من فرستاده می‌شود. فایل <bdi lang="en">Player.log</bdi> نام کاربری ویندوز و مدل کارت گرافیکت را هم در خودش دارد.</p>
   </form>
 </section>
 </main>

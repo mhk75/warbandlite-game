@@ -136,14 +136,8 @@
     <p>This is a test version, so what annoyed you is as useful as what you liked. Short is fine, and so is Persian or English.</p>
     <p>If something broke, the file Player.log helps a lot. Take it before you start the game again, because every start writes a new one. Paste this into the address bar of a folder to find it:<code class="path">%USERPROFILE%\AppData\LocalLow\mhk\Warlords of Alborz\Player.log</code></p>
   </div>
-  <form id="form" method="POST" enctype="multipart/form-data">
-    <input type="hidden" name="_subject" value="Warlords of Alborz feedback">
-    <input type="hidden" name="_template" value="table">
-    <input type="hidden" name="_captcha" value="false">
-    <input type="hidden" name="_next" id="nextpage" value="">
-    <input type="hidden" name="version" id="version" value="">
-    <input type="hidden" name="page" value="en">
-    <input class="trap" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <form id="form">
+    <input class="trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div><label for="thoughts">What did you think of it?</label><textarea id="thoughts" name="thoughts" required></textarea></div>
     <div><label for="wrong">What went wrong, or was unclear? <span class="hint">What were you doing when it happened?</span></label><textarea id="wrong" name="went wrong or unclear"></textarea></div>
     <fieldset><legend>Would you play it again?</legend><div class="pick">
@@ -155,10 +149,10 @@
       <div><label for="who">Your name <span class="hint">optional</span></label><input type="text" id="who" name="name" autocomplete="nickname"></div>
       <div><label for="reach">Where can I answer you? <span class="hint">email or Telegram, optional</span></label><input type="text" id="reach" name="contact"></div>
     </div>
-    <div><label for="log">Player.log or a screenshot <span class="hint">optional, up to 9 MB</span></label><input type="file" id="log" name="attachment" accept=".log,.txt,.png,.jpg,.jpeg,.zip"></div>
+    <div><label for="log">Player.log <span class="hint">optional, only the end of it is sent</span></label><input type="file" id="log" accept=".log,.txt"></div>
     <button class="big" type="submit">Send feedback</button>
-    <p class="say" id="say" role="status" hidden data-off="The form is not connected yet, so nothing was sent." data-big="That file is larger than 9 MB. Zip it, or send without it."></p>
-    <p class="hint">What you write is sent to me by email, through formsubmit.co. Player.log also holds your Windows user name and what graphics card you have.</p>
+    <p class="say" id="say" role="status" hidden data-off="The form is not connected yet, so nothing was sent." data-fail="It did not go through. Your words are still here: try again in a minute, or copy them and send them to me yourself." data-wait="Sending…"></p>
+    <p class="hint">What you write is sent to me by email, through web3forms.com. Player.log also holds your Windows user name and what graphics card you have.</p>
   </form>
 </section>
 </main>

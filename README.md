@@ -11,12 +11,12 @@ download button takes it from there. The repository was called `warbandlite-game
 
 ## The feedback form, once
 
-The form goes to your mail through [formsubmit.co](https://formsubmit.co), which needs no account.
+The form goes to your mail through [web3forms.com](https://web3forms.com): free up to 250 messages a month, without files,
+so only the last 10 KB of a Player.log is sent, as text.
 
-1. In `release.js` put your email address in `feedback`, commit and push.
-2. Open the page, send yourself a test. formsubmit.co writes to you: click its confirmation link.
-3. That mail also gives you a random name for your address. Put it in `feedback` in place of the
-   address and push again, so that nobody can read your address on the page.
+1. On web3forms.com choose **Create your Form**, give your email address and confirm it. You get an access key.
+2. In `release.js` put that key in `feedback`, commit and push. The key may be public; your address is not in it.
+3. Open the page and send yourself a test.
 
 ## A new version of the game
 

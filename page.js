@@ -30,15 +30,39 @@
   $("next").addEventListener("click", () => step(1));
 
   // ---- the feedback ----
-  const form = $("form"), note = $("say");
-  $("version").value = R.version || "";
-  $("nextpage").value = new URL("thanks.html", location.href.split(/[?#]/)[0]).href;
-  if (R.feedback) form.action = "https://formsubmit.co/" + R.feedback;
-  form.addEventListener("submit", e => {
-    const file = $("log").files[0], tooBig = file && file.size > 9e6;
-    if (R.feedback && !tooBig) return;
+  const form = $("form"), note = $("say"), send = form.querySelector("button[type=submit]");
+  const key = /^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$/i.test(R.feedback || "") ? R.feedback : "";
+  const tell = words => { note.textContent = words; note.hidden = false; };
+  // the free plan takes no files, so the end of Player.log goes as text
+  const endOf = async file => (await file.slice(-10000).text()).replace(/^\uFFFD+/, "");
+
+  form.addEventListener("submit", async e => {
     e.preventDefault();
-    note.textContent = tooBig ? note.dataset.big : note.dataset.off;
-    note.hidden = false;
+    if (!key) return tell(note.dataset.off);
+    send.disabled = true;
+    tell(note.dataset.wait);
+    const stop = new AbortController(), late = setTimeout(() => stop.abort(), 40000);
+    try {
+      const said = { access_key: key, subject: "Warlords of Alborz feedback", from_name: "Warlords of Alborz" };
+      for (const [name, value] of new FormData(form)) if (value) said[name] = value;
+      if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(said.contact || "")) said.email = said.contact;
+      said.version = R.version || "";
+      said.page = document.documentElement.lang;
+      const file = $("log").files[0];
+      if (file) said["end of " + file.name] = await endOf(file);
+      const answer = await fetch("https://api.web3forms.com/submit", {
+        method: "POST", signal: stop.signal, body: JSON.stringify(said),
+        headers: { "Content-Type": "application/json", Accept: "application/json" }
+      });
+      if (!answer.ok || !(await answer.json()).success) throw new Error("refused: " + answer.status);
+      form.reset();
+      location.href = new URL("thanks.html", location.href.split(/[?#]/)[0]).href;
+    } catch (wrong) {
+      console.warn(wrong);
+      tell(note.dataset.fail);
+    } finally {
+      clearTimeout(late);
+      send.disabled = false;
+    }
   });
 }

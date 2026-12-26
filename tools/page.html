@@ -136,14 +136,8 @@
     <p>{tell_1}</p>
     <p>{tell_2}</p>
   </div>
-  <form id="form" method="POST" enctype="multipart/form-data">
-    <input type="hidden" name="_subject" value="Warlords of Alborz feedback">
-    <input type="hidden" name="_template" value="table">
-    <input type="hidden" name="_captcha" value="false">
-    <input type="hidden" name="_next" id="nextpage" value="">
-    <input type="hidden" name="version" id="version" value="">
-    <input type="hidden" name="page" value="{lang}">
-    <input class="trap" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <form id="form">
+    <input class="trap" type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div><label for="thoughts">{q1}</label><textarea id="thoughts" name="thoughts" required></textarea></div>
     <div><label for="wrong">{q2} <span class="hint">{q2_hint}</span></label><textarea id="wrong" name="went wrong or unclear"></textarea></div>
     <fieldset><legend>{q3}</legend><div class="pick">
@@ -155,9 +149,9 @@
       <div><label for="who">{q4} <span class="hint">{optional}</span></label><input type="text" id="who" name="name" autocomplete="nickname"></div>
       <div><label for="reach">{q5} <span class="hint">{q5_hint}</span></label><input type="text" id="reach" name="contact"></div>
     </div>
-    <div><label for="log">{q6} <span class="hint">{q6_hint}</span></label><input type="file" id="log" name="attachment" accept=".log,.txt,.png,.jpg,.jpeg,.zip"></div>
+    <div><label for="log">{q6} <span class="hint">{q6_hint}</span></label><input type="file" id="log" accept=".log,.txt"></div>
     <button class="big" type="submit">{send}</button>
-    <p class="say" id="say" role="status" hidden data-off="{off}" data-big="{toobig}"></p>
+    <p class="say" id="say" role="status" hidden data-off="{off}" data-fail="{fail}" data-wait="{wait}"></p>
     <p class="hint">{privacy}</p>
   </form>
 </section>
