@@ -1,13 +1,13 @@
 # Warlords of Alborz: the web page
 
-The page people download the game from and send feedback through: https://mhk75.github.io/warlords-of-alborz/
-(Persian: https://mhk75.github.io/warlords-of-alborz/fa/)
+The page people download the game from and send feedback through: https://mhk75.github.io/warlords-of-alborz-game/
+(Persian: https://mhk75.github.io/warlords-of-alborz-game/fa/)
 
 ## Online
 
 The site is this repository on GitHub Pages (**Settings > Pages**, branch `main`, folder `/ (root)`): a push updates it.
 The game is in **Releases**: the newest one must hold a file called exactly `WarlordsOfAlborz_Setup.exe`, because the
-download button takes it from there. The repository was called `warbandlite-game` until version 0.3.
+download button takes it from there. The repository was called `warbandlite-game` until version 0.3. (`warlords-of-alborz`, without `-game`, is the source of the game.)
 
 ## The feedback form, once
 

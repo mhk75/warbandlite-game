@@ -2,8 +2,8 @@
 Run it after changing any of those:  python tools/build.py"""
 import pathlib, re
 
-SITE = "https://mhk75.github.io/warlords-of-alborz/"
-FILE = "https://github.com/mhk75/warlords-of-alborz/releases/latest/download/WarlordsOfAlborz_Setup.exe"
+SITE = "https://mhk75.github.io/warlords-of-alborz-game/"
+FILE = "https://github.com/mhk75/warlords-of-alborz-game/releases/latest/download/WarlordsOfAlborz_Setup.exe"
 CODE_LOG = r'<code class="path">%USERPROFILE%\AppData\LocalLow\mhk\Warlords of Alborz\Player.log</code>'
 
 EN = dict(
