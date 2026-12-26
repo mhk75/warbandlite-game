@@ -1,15 +1,13 @@
-# Warband Lite: the web page
+# Warlords of Alborz: the web page
 
-The page people download the game from and send feedback through: https://mhk75.github.io/warbandlite-game/
-(Persian: https://mhk75.github.io/warbandlite-game/fa/)
+The page people download the game from and send feedback through: https://mhk75.github.io/warlords-of-alborz/
+(Persian: https://mhk75.github.io/warlords-of-alborz/fa/)
 
-## Putting it online, once
+## Online
 
-1. On GitHub make a new **public** repository called `warbandlite-game`, empty (no README).
-2. In this folder: `git remote add origin https://github.com/mhk75/warbandlite-game.git`, then `git push -u origin main`.
-3. In the repository: **Settings > Pages > Deploy from a branch**, branch `main`, folder `/ (root)`, Save.
-4. **Releases > Create a new release**: tag `v0.3`, attach `WarbandLite_Setup.exe`, Publish.
-   The file must have exactly that name: the download button takes it from the newest release.
+The site is this repository on GitHub Pages (**Settings > Pages**, branch `main`, folder `/ (root)`): a push updates it.
+The game is in **Releases**: the newest one must hold a file called exactly `WarlordsOfAlborz_Setup.exe`, because the
+download button takes it from there. The repository was called `warbandlite-game` until version 0.3.
 
 ## The feedback form, once
 
@@ -22,7 +20,7 @@ The form goes to your mail through [formsubmit.co](https://formsubmit.co), which
 
 ## A new version of the game
 
-1. A new release with the new `WarbandLite_Setup.exe`.
+1. A new release with the new `WarlordsOfAlborz_Setup.exe`.
 2. In `release.js`: version, date, megabytes and checksum. Commit and push.
 
 ## Changing the words or pictures
